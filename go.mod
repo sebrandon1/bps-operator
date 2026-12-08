@@ -1,6 +1,6 @@
 module github.com/sebrandon1/bps-operator
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/k8snetworkplumbingwg/network-attachment-definition-client v1.7.7
